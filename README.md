@@ -37,6 +37,13 @@
 <p>UI, API and mobile viewport tests across multiple browsers, with traces and video kept on failure.</p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/MuradHsynv/restful-booker-api-tests">Restful-Booker API tests</a></h3>
+<p>Java API tests with REST Assured, JUnit 5 and JSON Schema validation, run in GitHub Actions.</p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 ## ☕ Java backend
