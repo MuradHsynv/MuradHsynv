@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Murad Huseynov, Automation QA Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#134e4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="220" rx="16" fill="url(#bg)"/>
+  <text x="48" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#f8fafc">Murad Huseynov</text>
+  <text x="48" y="136" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#5eead4">Automation QA Engineer @ EPAM</text>
+  <text x="48" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">Test automation · Java backend background</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="15">
+    <rect x="580" y="46" width="272" height="128" rx="10" fill="#020617" opacity="0.7"/>
+    <circle cx="600" cy="66" r="5" fill="#f87171"/><circle cx="618" cy="66" r="5" fill="#fbbf24"/><circle cx="636" cy="66" r="5" fill="#4ade80"/>
+    <text x="598" y="101" fill="#94a3b8">$ run tests</text>
+    <text x="598" y="126" fill="#4ade80">✓ understand the system</text>
+    <text x="598" y="148" fill="#4ade80">✓ automate the checks</text>
+  </g>
+</svg>
